@@ -7,7 +7,8 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "Tuxie",
-            path: "Sources/Tuxie"
+            path: "Sources/Tuxie",
+            resources: [.copy("Resources/sprites")]
         )
     ]
 )

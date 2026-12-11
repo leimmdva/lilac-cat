@@ -1,0 +1,200 @@
+{
+  "idle": {
+    "frames": 8,
+    "fps": 6,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/idle.png"
+  },
+  "blink": {
+    "frames": 4,
+    "fps": 12,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/blink.png"
+  },
+  "walk": {
+    "frames": 8,
+    "fps": 10,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/walk.png"
+  },
+  "run": {
+    "frames": 6,
+    "fps": 14,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/run.png"
+  },
+  "stretch": {
+    "frames": 8,
+    "fps": 6,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/stretch.png"
+  },
+  "sit_down": {
+    "frames": 2,
+    "fps": 8,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/sit_down.png"
+  },
+  "sit": {
+    "frames": 6,
+    "fps": 4,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/sit.png"
+  },
+  "yawn": {
+    "frames": 5,
+    "fps": 4,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/yawn.png"
+  },
+  "groom_paw": {
+    "frames": 11,
+    "fps": 6,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/groom_paw.png"
+  },
+  "groom_body": {
+    "frames": 8,
+    "fps": 5,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/groom_body.png"
+  },
+  "loaf": {
+    "frames": 6,
+    "fps": 3,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/loaf.png"
+  },
+  "sleep": {
+    "frames": 4,
+    "fps": 2,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/sleep.png"
+  },
+  "happy": {
+    "frames": 4,
+    "fps": 5,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/happy.png"
+  },
+  "surprised": {
+    "frames": 4,
+    "fps": 8,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/surprised.png"
+  },
+  "held": {
+    "frames": 4,
+    "fps": 6,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/held.png"
+  },
+  "front_sit": {
+    "frames": 6,
+    "fps": 4,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_sit.png"
+  },
+  "front_blink": {
+    "frames": 4,
+    "fps": 12,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_blink.png"
+  },
+  "front_look": {
+    "frames": 6,
+    "fps": 3,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_look.png"
+  },
+  "front_yawn": {
+    "frames": 4,
+    "fps": 4,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_yawn.png"
+  },
+  "front_groom": {
+    "frames": 8,
+    "fps": 6,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_groom.png"
+  },
+  "front_happy": {
+    "frames": 4,
+    "fps": 5,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_happy.png"
+  },
+  "front_sleep": {
+    "frames": 4,
+    "fps": 2,
+    "frameSize": [
+      64,
+      48
+    ],
+    "sheet": "sheets/front_sleep.png"
+  }
+}
